@@ -34,7 +34,17 @@ Colocar em prática os conhecimentos adquiridos durante o curso de Desenvolvimen
 
 Além de trabalhar com HTML, CSS e JavaScript, o projeto permitiu aprofundar conhecimentos em lógica de programação, manipulação de elementos da interface e desenvolvimento responsivo.
 
-## 👨‍💻 Desenvolvedor
+🖥️ Demonstração
+
+ <P><b>Versão Para Computador:<B></P>
+ <img src="https://github.com/nilsonrodriguess/projeto-currency-converter/blob/master/imagempc.png?raw=true" alt="img-pc" width="400" />
+  </a>
+
+  <P><b>Versão Para Celular:<B></P>
+ <img src="https://github.com/nilsonrodriguess/projeto-currency-converter/blob/master/imagemcelular.png?raw=true" alt="img-cell" width="200" />
+  </a>
+
+ ## 👨‍💻 Desenvolvedor
 
 **Nilson Rodrigues**
 
